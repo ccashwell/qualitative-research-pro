@@ -1,0 +1,42 @@
+# Research Data Security Rules
+
+## Participant Data Protection
+
+### Never in Version Control
+- No interview transcripts containing identifiable information
+- No field notes with real participant names
+- No consent forms or IRB documents with PII
+- No audio/video recordings
+- Add to `.gitignore`: `data/`, `transcripts/`, `recordings/`, `*.wav`, `*.mp3`, `*.mp4`
+
+### Anonymization Requirements
+- Assign pseudonyms before any analysis begins
+- Remove or replace identifying details (locations, organizations, dates)
+- Track pseudonym-to-identity mappings in a separate, encrypted file
+- Never include the mapping file in shared repositories
+
+### Data Storage
+- Encrypt qualitative data files at rest
+- Use institution-approved storage for raw data
+- Restrict access to authorized research team members only
+- Maintain a data access log
+
+### In Analysis Output
+- Use pseudonyms in all code labels, memos, and category descriptions
+- Remove or alter contextual details that could identify participants
+- Flag any data extract in a manuscript that might be identifying
+
+## Ethical Safeguards
+- Never share raw data without explicit IRB approval
+- Participant withdrawal means removing their data from analysis
+- Report any breach to IRB immediately
+- Follow institution-specific data retention policies
+
+## Checklist (Before Every Commit)
+- [ ] No participant names in any committed file
+- [ ] No identifying information in code labels or memos
+- [ ] Data directory is in `.gitignore`
+- [ ] Pseudonym mapping file is NOT in the repository
+- [ ] No audio/video files in the repository
+
+Consider these rules if they affect your changes.

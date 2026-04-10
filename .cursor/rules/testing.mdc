@@ -1,0 +1,38 @@
+# Testing Rules
+
+## Hook Testing
+
+Tests live in `hooks/src/__tests__/` using vitest.
+
+```typescript
+import { describe, it, expect } from 'vitest';
+
+describe('citation-validator', () => {
+  it('validates APA 7th author-date format', () => {
+    expect(validateCitation('(Glaser, 1978)')).toBe(true);
+  });
+
+  it('flags missing year', () => {
+    expect(validateCitation('(Glaser)')).toBe(false);
+  });
+});
+```
+
+### Test Commands
+
+```bash
+cd hooks
+npm test              # run all tests
+npm run test:watch    # watch mode
+npm run check         # TypeScript type check
+```
+
+## Methodology Validation
+
+When agents make methodology claims:
+- Verify against primary source texts
+- Distinguish between GT traditions (Glaser vs. Strauss & Corbin vs. Charmaz)
+- Ensure coding examples use realistic (pseudonymized) qualitative data
+- Check that procedures match the claimed methodology
+
+Consider these rules if they affect your changes.

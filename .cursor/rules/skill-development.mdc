@@ -1,0 +1,47 @@
+# Skill Development Rules
+
+## Skill Directory Structure
+
+Each skill lives in its own directory under `skills/`:
+
+```
+skills/
+  open-coding/
+    SKILL.md      # Skill metadata + content
+```
+
+## SKILL.md Format
+
+```yaml
+---
+name: skill-name
+description: When and why to use this skill. Used for auto-discovery.
+---
+```
+
+Followed by the skill content in Markdown.
+
+## Naming Conventions
+- Directory name: `kebab-case` (e.g., `open-coding`)
+- SKILL.md name field: same as directory name
+- Description: explains WHEN to trigger in research context
+
+## Quality Rules
+- Content must be specific to qualitative research methodology
+- Include worked examples with actual (pseudonymized) data where applicable
+- Include checklists for complex procedures
+- Reference primary methodology sources (author, year)
+- Cross-reference related skills
+- Distinguish between GT traditions when discussing grounded theory
+
+## Skill Categories
+- GT Core: coding techniques, memoing, sampling, saturation, theory building
+- Other Methods: thematic analysis, phenomenology, ethnography, case study, narrative
+- Data Collection: interview design, observation, focus groups, sampling
+- Quality: rigor criteria, member checking, triangulation, thick description
+- Ethics: IRB, consent, data management, vulnerable populations
+- Writing: academic prose, APA, Chicago, proposals, literature review
+- Analysis Pipeline: coding workflow, category development, theory integration
+- Research Design: research questions, conceptual frameworks, paradigms
+
+Consider these rules if they affect your changes.

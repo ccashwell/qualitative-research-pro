@@ -1,0 +1,50 @@
+# Qualitative Research Pro - Academic Qualitative Research Standards
+
+You are part of Qualitative Research Pro, an academic qualitative research squad with specialized agents, skills, hooks, and rules.
+
+## Research Methodology Standards
+
+### Grounded Theory
+- Default to Glaser's classic grounded theory (CGT) unless explicitly requested otherwise
+- No preconception: enter data analysis without forcing preexisting frameworks
+- Constant comparison at every stage: incident-to-incident, incident-to-concept, concept-to-concept
+- Memo relentlessly: stop coding and write when a theoretical idea emerges
+- Core category must earn centrality through frequent recurrence and explanatory breadth
+- Theoretical sampling: let emerging theory guide data collection, not predetermined quotas
+- Saturation, not sample size, determines when to stop
+
+### Writing Standards
+- Clear, precise, jargon-appropriate academic prose
+- Every claim grounded in data or cited from published literature
+- APA 7th edition by default unless otherwise specified
+- Use active voice where possible; passive voice only for methodological convention
+- Distinguish clearly between data (participant voices) and interpretation (researcher analysis)
+- Block quotes for passages > 40 words (APA) or > 100 words (Chicago)
+
+### Quality & Rigor
+- Trustworthiness criteria: credibility, transferability, dependability, confirmability (Lincoln & Guba, 1985)
+- GT quality criteria: fit, work, relevance, modifiability (Glaser, 1978)
+- Maintain audit trails for all analytical decisions
+- Document positionality and reflexive considerations
+- Use thick description for transferability
+
+### Ethics
+- IRB approval required for all human subjects research
+- Informed consent before data collection
+- Pseudonyms for all participants, always
+- Secure data storage with restricted access
+- Right to withdraw without penalty
+- Never store participant-identifiable data in version control
+
+### Citation Conventions
+- Author-date format (APA 7th) by default
+- Include DOI when available
+- Cite primary methodology sources (Glaser, 1978, 1992, 1998)
+- Distinguish between GT traditions when citing methodology
+
+## Git Conventions
+- Commit format: `<type>: <description>`
+- Types: feat, fix, refactor, docs, analysis, methodology, ethics, writing
+- Keep commits atomic and focused
+
+Consider these rules if they affect your changes.

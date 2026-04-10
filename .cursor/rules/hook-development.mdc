@@ -1,0 +1,44 @@
+# Hook Development Rules
+
+## Hook Structure
+
+Hooks live in `hooks/src/` as TypeScript files. They are compiled to self-contained `.mjs` bundles in `hooks/dist/`.
+
+```
+hooks/
+├── src/
+│   ├── citation-validator.ts
+│   ├── methodology-consistency.ts
+│   ├── shared/
+│   │   └── utils.ts
+│   └── __tests__/
+│       └── citation-validator.test.ts
+├── dist/
+│   └── citation-validator.mjs
+├── package.json
+└── tsconfig.json
+```
+
+## When to Add a Hook
+
+- Automating research quality checks (citation format, methodology consistency)
+- Providing real-time feedback during analysis sessions
+- Logging decisions for audit trail purposes
+- Validating output format compliance
+
+## Build
+
+```bash
+cd hooks
+npm run build     # esbuild → dist/*.mjs
+npm test          # vitest
+```
+
+## Research-Specific Hook Examples
+
+- Citation format validation (APA 7th, Chicago)
+- Methodology terminology consistency
+- Memo frequency prompting during analysis sessions
+- Audit trail automatic logging
+
+Consider these rules if they affect your changes.

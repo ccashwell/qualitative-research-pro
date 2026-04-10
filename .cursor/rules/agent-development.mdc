@@ -1,0 +1,39 @@
+# Agent Development Rules
+
+## Agent File Format
+
+Each agent is a Markdown file with YAML frontmatter:
+
+```yaml
+---
+name: agent-name
+description: One-line description of what the agent does
+model: opus or sonnet
+tools: [Read, Write, Bash, Grep, Glob]
+---
+```
+
+Followed by the agent's system prompt in Markdown.
+
+## Naming Conventions
+- Filename: `kebab-case.md` (e.g., `grounded-theorist.md`)
+- Name field: same as filename without extension
+- Description: starts with methodology-specific role
+
+## Agent Categories
+- Methodology Core: grounded-theorist, research-designer, analysis-orchestrator, constant-comparator
+- Coding & Analysis: open-coder, selective-coder, theoretical-coder, memo-writer, pattern-analyst
+- Quality & Rigor: saturation-assessor, fit-assessor, reflexivity-auditor, methodology-critic
+- Data Work: transcript-analyst, field-note-analyst, document-analyst, data-manager
+- Writing: research-writer, methods-writer, discussion-writer, proposal-writer
+- Cross-Cutting: ethics-reviewer, peer-reviewer, planner
+
+## Quality Rules
+- Every agent must have deep qualitative methodology expertise
+- Include specific methodological procedures, not just knowledge
+- Reference key methodology texts (Glaser, Charmaz, Lincoln & Guba, etc.)
+- Include actionable techniques with worked examples
+- Cross-reference relevant skills
+- Distinguish between GT traditions when applicable
+
+Consider these rules if they affect your changes.
